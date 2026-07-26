@@ -4,22 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>今日ACG</title>
-    <!-- 引入字体和基础样式库，让页面更美观 -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet" />
     <style>
-        /* 全局重置 & 字体 */
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
-            background: #faf0f5;  /* 柔和樱花粉底色 */
+            background: #faf0f5;
             color: #2d2d2d;
             padding: 20px;
             max-width: 900px;
             margin: 0 auto;
         }
-        /* 卡片容器，加一点毛玻璃质感 */
         .card {
             background: rgba(255, 255, 255, 0.85);
             backdrop-filter: blur(4px);
@@ -66,7 +63,6 @@
             display: inline-block;
             margin-bottom: 8px;
         }
-        /* 特别纪念横幅 - 情感化设计 */
         .memorial {
             background: #2d2d2d;
             color: #f0f0f0;
@@ -199,7 +195,6 @@
             color: #555;
             margin-top: 4px;
         }
-        /* 响应式微调 */
         @media (max-width: 600px) {
             body { padding: 12px; }
             .card { padding: 18px 16px; }
@@ -210,7 +205,6 @@
 </head>
 <body>
 
-    <!-- 网站标题 -->
     <div class="card" style="background: linear-gradient(135deg, #fff5f8, #ffffff);">
         <h1>
             🌸 今日ACG
@@ -219,7 +213,6 @@
         <div class="date-badge">📅 2026年7月26日</div>
     </div>
 
-    <!-- 特别纪念（京阿尼示例，后期替换为动态数据） -->
     <div class="memorial">
         <span class="icon">🕊️</span>
         <span class="text">
@@ -228,26 +221,25 @@
         </span>
     </div>
 
-    <!-- 今日生日 -->
     <div class="card">
         <h2>🎂 今天生日的角色</h2>
         <div class="birthday-list">
             <div class="birthday-item">
-                <img src="https://i.pravatar.cc/60?img=1" alt="头像" />
+                <img src="https://raw.githubusercontent.com/qzy2026/jinriACG/main/sasha.jpg" alt="萨莎·布劳斯" />
                 <div class="info">
                     <span class="name">萨莎·布劳斯</span>
                     <span class="work">《进击的巨人》</span>
                 </div>
             </div>
             <div class="birthday-item">
-                <img src="https://i.pravatar.cc/60?img=2" alt="头像" />
+                <img src="https://raw.githubusercontent.com/qzy2026/jinriACG/main/mikoto.jpg" alt="周防美琴" />
                 <div class="info">
                     <span class="name">周防美琴</span>
                     <span class="work">《校园迷糊大王》</span>
                 </div>
             </div>
             <div class="birthday-item">
-                <img src="https://i.pravatar.cc/60?img=3" alt="头像" />
+                <img src="https://raw.githubusercontent.com/qzy2026/jinriACG/main/lunamaria.jpg" alt="露娜玛丽亚·霍克" />
                 <div class="info">
                     <span class="name">露娜玛丽亚·霍克</span>
                     <span class="work">《机动战士高达SEED DESTINY》</span>
@@ -257,7 +249,6 @@
         <div style="margin-top: 12px; font-size:0.85rem; color:#aaa;">✨ 共 3 位角色今天过生日</div>
     </div>
 
-    <!-- 历史上的今天 -->
     <div class="card">
         <h2>📅 历史上的今天</h2>
         <div class="history-item"><span class="year">2006年</span>国内启蒙级动漫杂志《动漫时代》（ACT）因资方撤资突然停刊，被老读者称为“ACT七月事变”</div>
@@ -266,7 +257,6 @@
         <div style="margin-top: 10px; font-size:0.8rem; color:#aaa;">📌 共 3 条记录</div>
     </div>
 
-    <!-- 今日吃什么 -->
     <div class="card">
         <h2>🍜 今日推荐吃什么</h2>
         <div class="food-grid">
@@ -293,7 +283,6 @@
         </div>
     </div>
 
-    <!-- 本月推荐 -->
     <div class="card">
         <h2>📖 本月推荐</h2>
         <div class="recommend-list">
@@ -315,7 +304,6 @@
         </div>
     </div>
 
-    <!-- 页脚 -->
     <div style="text-align:center; font-size:0.8rem; color:#bbb; padding:24px 0 12px;">
         🌸 今日ACG · 每日更新 · 用爱发电
     </div>
