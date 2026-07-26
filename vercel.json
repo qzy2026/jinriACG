@@ -1,0 +1,6 @@
+{
+  "name": "jinriACG",
+  "builds": [
+    { "src": "*.html", "use": "@vercel/static" }
+  ]
+}
